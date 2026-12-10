@@ -1,0 +1,54 @@
+{
+  "name": "buttermilk-thicket-theme",
+  "displayName": "Buttermilk & Thicket Theme",
+  "description": "Three colour cards as three coordinated VS Code variants: buttermilk cream, deep thicket green and a cool berry plate.",
+  "version": "1.0.0",
+  "publisher": "lilinhuang",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "buttermilk",
+    "thicket",
+    "berry",
+    "cream",
+    "moss",
+    "sage",
+    "nordic"
+  ],
+  "icon": "assets/icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "galleryBanner": {
+    "color": "#0B3823",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaxicy/buttermilk-thicket-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Buttermilk & Thicket Buttermilk",
+        "uiTheme": "vs",
+        "path": "./themes/buttermilk-thicket-buttermilk-color-theme.json"
+      },
+      {
+        "label": "Buttermilk & Thicket Thicket",
+        "uiTheme": "vs-dark",
+        "path": "./themes/buttermilk-thicket-thicket-color-theme.json"
+      },
+      {
+        "label": "Buttermilk & Thicket Berry Plate",
+        "uiTheme": "vs",
+        "path": "./themes/buttermilk-thicket-berry-plate-color-theme.json"
+      }
+    ]
+  }
+}
